@@ -10,7 +10,7 @@ const InvoiceStatusTabs = ({
 }) => {
   const statusConfig = {
     'all': {
-      color: '#3b82f6',
+      color: '#0891b2',
       icon: null
     },
     'Draft': { 

@@ -69,7 +69,7 @@ const AddJobSection = ({
 
 const styles = StyleSheet.create({
   container: {
-    backgroundColor: '#3b82f6',
+    backgroundColor: '#0891b2',
     borderRadius: 12,
     marginBottom: 12,
     overflow: 'hidden',

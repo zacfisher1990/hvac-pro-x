@@ -9,7 +9,7 @@ const ToolsTabs = ({
 }) => {
   // Tool categories configuration
   const tabs = [
-    { id: 'Calculators', label: 'Calculators', icon: Calculator, color: '#3b82f6' },
+    { id: 'Calculators', label: 'Calculators', icon: Calculator, color: '#0891b2' },
     { id: 'Tables', label: 'Tables', icon: Table, color: '#6b7280' },
     { id: 'Schematics', label: 'Diagrams', icon: FileCode, color: '#f59e0b' },
     { id: 'Code', label: 'Code', icon: Code, color: '#10b981' },

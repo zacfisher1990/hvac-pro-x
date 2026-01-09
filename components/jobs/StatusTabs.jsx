@@ -9,7 +9,7 @@ const StatusTabs = ({
   colors 
 }) => {
   const statusConfig = {
-    'all': { color: '#3b82f6', icon: null },
+    'all': { color: '#0891b2', icon: null },
     'scheduled': { color: '#6b7280', icon: Clock },
     'in-progress': { color: '#f59e0b', icon: AlertCircle },
     'completed': { color: '#10b981', icon: CheckCircle },

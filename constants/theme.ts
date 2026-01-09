@@ -64,7 +64,7 @@ export const lightTheme: Theme = {
   pressed: '#e5e7eb',       // Pressed/active state
   
   // Status colors
-  blue: '#3b82f6',          // Primary blue
+  blue: '#0891b2',          // Primary teal (HVAC Pro X)
   green: '#10b981',         // Success/completed green
   amber: '#f59e0b',         // Warning/in-progress amber
   red: '#9f1239',           // Error/danger red
@@ -72,9 +72,9 @@ export const lightTheme: Theme = {
   
   // Semantic colors for job statuses
   scheduled: {
-    bg: '#dbeafe',
-    text: '#1e40af',
-    icon: '#3b82f6'
+    bg: '#cffafe',
+    text: '#155e75',
+    icon: '#0891b2'
   },
   inProgress: {
     bg: '#fef3c7',
@@ -101,8 +101,8 @@ export const lightTheme: Theme = {
     text: '#991b1b'
   },
   sent: {
-    bg: '#dbeafe',
-    text: '#1e40af'
+    bg: '#cffafe',
+    text: '#155e75'
   },
   unsent: {
     bg: '#f3f4f6',
@@ -129,7 +129,7 @@ export const darkTheme: Theme = {
   pressed: '#2f2f2f',       // Pressed/active state (47, 47, 47)
   
   // Status colors - Same as light mode for consistency
-  blue: '#3b82f6',
+  blue: '#0891b2',
   green: '#10b981',
   amber: '#f59e0b',
   red: '#9f1239',
@@ -137,9 +137,9 @@ export const darkTheme: Theme = {
   
   // Semantic colors for job statuses (adjusted for dark mode)
   scheduled: {
-    bg: '#1e3a8a',          // Darker blue background
-    text: '#93c5fd',        // Light blue text
-    icon: '#3b82f6'
+    bg: '#164e63',          // Darker teal background
+    text: '#67e8f9',        // Light cyan text
+    icon: '#0891b2'
   },
   inProgress: {
     bg: '#78350f',          // Darker amber background
@@ -166,8 +166,8 @@ export const darkTheme: Theme = {
     text: '#fca5a5'
   },
   sent: {
-    bg: '#1e3a8a',
-    text: '#93c5fd'
+    bg: '#164e63',
+    text: '#67e8f9'
   },
   unsent: {
     bg: '#1a1a1a',
